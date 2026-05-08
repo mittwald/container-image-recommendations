@@ -14,8 +14,8 @@ postgres:
       isAiGenerated: false
     - key: POSTGRES_DB
       description:
-        de: Passwort für den Postgres-Benutzer.
-        en: Password for the postgres-user.
+        de: Standard-Datenbank
+        en: default database 
       isSensitive: false
       isAiGenerated: false
   exposedPorts:
