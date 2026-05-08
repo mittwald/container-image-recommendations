@@ -1,0 +1,32 @@
+postgres:
+  env:
+    - key: POSTGRES_USER
+      description:
+        de: Benutzername für den Postgres-Benutzer.
+        en: Username for the postgres-user
+      isSensitive: false
+      isAiGenerated: false
+    - key: POSTGRES_PASSWORD
+      description:
+        de: Passwort für den Postgres-Benutzer.
+        en: Password for the postgres-user.
+      isSensitive: true 
+      isAiGenerated: false
+    - key: POSTGRES_DB
+      description:
+        de: Passwort für den Postgres-Benutzer.
+        en: Password for the postgres-user.
+      isSensitive: false
+      isAiGenerated: false
+  exposedPorts:
+    - port: 5432/tcp
+      description:
+        de: Port für die Postgres Instanz
+        en: port for the postgres instance
+      isAiGenerated: false
+  volumes:
+    - volume: /var/lib/postgresql
+      description:
+        de: Postgres Volumen
+        en: postgres volume
+      isAiGenerated: false
