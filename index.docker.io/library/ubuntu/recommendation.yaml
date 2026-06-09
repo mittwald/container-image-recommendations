@@ -1,0 +1,6 @@
+ubuntu:
+  entrypoint: "sleep"
+  command: "infinity"
+  env: []
+  exposedPorts: []
+  volumes: []
